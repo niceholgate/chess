@@ -75,6 +75,6 @@ def update_board(start_chess_coords: str, end_chess_coords: str):
 
 
 print_board()
-update_board('f2', 'f3')
+update_board('e2', 'e3')
 print_board()
 
