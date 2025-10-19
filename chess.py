@@ -78,3 +78,11 @@ print_board()
 update_board('e2', 'e3')
 print_board()
 
+def print_board_with_coords():
+    print('    ' + '   '.join(ALPHABET))  # Print column headers
+    for i, row in enumerate(BOARD):
+        print(f"{8 - i}  " + '  '.join(row))  # Print row number and row contents
+
+print_board_with_coords()
+update_board('e2', 'e3')
+print_board_with_coords()
